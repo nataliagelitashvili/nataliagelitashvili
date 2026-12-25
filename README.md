@@ -1,3 +1,7 @@
+<p align="right">
+  <strong>English</strong> &nbsp; · &nbsp; <a href="./PROFILE-KA.md">ქართული</a>
+</p>
+
 <img src="./nata-banner.jpg" width="100%" alt="Natalia Gelitashvili • Computer Technology Teacher and Trainer • Georgia">
 
 <p align="center">
