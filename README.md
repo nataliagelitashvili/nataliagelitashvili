@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Natalia Gelitashvili</h1>
+<h1 align="center">Hi, I'm Natalia Gelitashvili</h1>
 
 <h3 align="center">
 Computer Technology Teacher | Trainer | Front-end Development Student
